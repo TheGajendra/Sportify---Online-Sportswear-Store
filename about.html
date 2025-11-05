@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Online Sportswear Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* About Us Page Styles */
+#about-us {
+    padding: 60px 20px;
+    background-color: #f4f4f4;
+}
+
+.about-us-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-us-text {
+    flex: 1;
+    color: #333;
+}
+
+.about-us-text h1 {
+    font-size: 3em;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.about-us-text p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.about-us-text h2 {
+    font-size: 2em;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.about-us-text ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.about-us-text ul li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.about-us-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-us-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#our-team {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.team-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-container h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.team-members {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.team-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.team-member h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.team-member p {
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="index.html">Products</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about-us">
+        <div class="about-us-container">
+            <!-- About Us Text Content -->
+            <div class="about-us-text">
+                <h1>About Us</h1>
+                <p>Welcome to our Online Sportswear Store, where fitness meets fashion! Our goal is to provide top-quality sportswear that enhances performance and boosts confidence. From professional athletes to fitness enthusiasts, we cater to all with a wide range of stylish, comfortable, and durable sportswear.</p>
+                <h2>Our Mission</h2>
+                <p>We aim to deliver innovative and affordable sportswear that not only performs well but also makes our customers feel confident and motivated. We believe in creating a healthier, more active world with the best gear for every kind of sport.</p>
+                <h2>Our Values</h2>
+                <ul>
+                    <li><strong>Quality</strong> - We prioritize the highest standards in material and craftsmanship.</li>
+                    <li><strong>Innovation</strong> - Constantly evolving to bring the latest trends and technology to our products.</li>
+                    <li><strong>Sustainability</strong> - Striving to make eco-friendly choices in every aspect of our business.</li>
+                    <li><strong>Customer-Centric</strong> - Our customers are at the heart of everything we do.</li>
+                </ul>
+            </div>
+
+            <!-- About Us Image Section -->
+            <div class="about-us-image">
+                <img src="about.jpg" alt="Our Sportswear Collection">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="our-team">
+        <div class="team-container">
+            <h2>Meet Our Team</h2>
+            <div class="team-members">
+                <div class="team-member">
+                    <img src="member1.jpg" alt="Team Member 1">
+                    <h3>John Doe</h3>
+                    <p>Founder & CEO</p>
+                    <p>With years of experience in sports and fashion, John leads the team with a passion for creating the best sportswear in the market.</p>
+                </div>
+                <div class="team-member">
+                    <img src="member2.jpg" alt="Team Member 2">
+                    <h3>Jane Smith</h3>
+                    <p>Head of Product Design</p>
+                    <p>Jane is the creative genius behind our cutting-edge designs, making sure every piece blends functionality and style.</p>
+                </div>
+                <div class="team-member">
+                    <img src="memder3.jpg" alt="Team Member 3">
+                    <h3>Robert Brown</h3>
+                    <p>Marketing Director</p>
+                    <p>Robert is dedicated to making sure our message reaches the right audience, spreading the word about our high-quality sportswear.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Online Sportswear Store. All Rights Reserved.</p>
+            <p>Designed with ❤️ by POOJA</p>
+        </div>
+    </footer>
+    
+    <script></script>
+</body>
+</html>

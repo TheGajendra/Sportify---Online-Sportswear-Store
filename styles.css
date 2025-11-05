@@ -1,0 +1,470 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body and background */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #333;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav ul li a:hover {
+    color: #f39c12;
+}
+
+/* Home Page Section with Background Image */
+#home {
+    background: url('banner.webp') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 150px 20px;
+    position: relative;
+    height: 650px;
+}
+
+.home-text {
+    position: relative;
+    z-index: 2;  /* Ensure the text appears above the background */
+}
+
+.home-text h1 {
+    font-size: 48px;
+    animation: fadeIn 2s ease-out;
+    margin-bottom: 20px; /* Space between the heading and the paragraph */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.home-text p {
+    font-size: 20px;
+    animation: fadeIn 2s ease-out 1s;
+    margin-bottom: 20px; /* Space between the paragraph and the button */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.home-text .btn {
+    background-color: #f39c12;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+.btn {
+    background-color: #f39c12;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.home-text .btn:hover {
+    background-color: #e67e22;
+}
+
+/* Categories Section */
+#categories {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#categories h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.category-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.category-item {
+    width: 30%;
+    text-align: center;
+    cursor: pointer;
+    animation: scaleUp 1s ease-out;
+}
+
+.category-item img {
+    width: 50%;
+    height: 70%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.category-item img:hover {
+    transform: scale(1.1);
+}
+
+.category-item h3 {
+    margin-top: 10px;
+    font-size: 24px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+/* Footer */
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 220px;
+    padding: 10px;
+}
+.footer-column p{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer-column h3 {
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    padding: 0;
+    
+}
+
+.footer-column ul li {
+    margin: 10px 0;
+}
+
+.footer-column ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 1em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.social-icon img:hover {
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    background-color: #222;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 1em;
+    margin: 5px 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer-bottom a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleUp {
+    from {
+        transform: scale(0.8);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+
+.hidden {
+    display: none;
+}
+
+#products {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Ensures products wrap on smaller screens */
+}
+
+.product-item {
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 200px; /* Fixed width for uniform size */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+}
+
+.product-item h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.product-item p {
+    margin: 5px 0 15px;
+    font-size: 1em;
+    color: green;
+}
+
+.product-item .btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+    position:relative;
+}
+
+.product-item .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Cart Section */
+.cart-modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+}
+
+.cart-modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    border-radius: 8px;
+}
+
+.cart-modal-content h2 {
+    margin-top: 0;
+}
+
+.close-btn {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Cart Section */
+#cart-list {
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    padding: 10px;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+.cart-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.cart-item h3 {
+    font-size: 1em;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.cart-item p {
+    font-size: 1em;
+    margin: 0;
+}
+
+.cart-item .btn {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cart-item .btn:hover {
+    background-color: #e60000;
+}
+
+#intro-before-categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+}
+
+#intro-before-categories .intro-text {
+    flex: 1;
+    padding: 20px;
+}
+
+#intro-before-categories .intro-text h2 {
+    font-size: 2.5em;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+}
+
+#intro-before-categories .intro-image {
+    flex: 1;
+}
+
+#intro-before-categories .intro-image img {
+    width: 100%;
+    height: 500px;
+    border-radius: 8px;
+}
+#intro-after-categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+}
+
+#intro-after-categories .intro-image {
+    flex: 1;
+}
+
+#intro-after-categories .intro-image img {
+    width: 100%;
+    height: 500px;
+    border-radius: 8px;
+}
+
+#intro-after-categories .intro-text {
+    flex: 1;
+    padding: 20px;
+}
+
+#intro-after-categories .intro-text h2 {
+    font-size: 2.5em;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+}

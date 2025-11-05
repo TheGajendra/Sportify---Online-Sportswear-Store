@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Online Sportswear Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Payment Page Styles */
+#payment {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+}
+
+.payment-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.payment-container h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-row {
+    margin-bottom: 20px;
+}
+
+.form-row label {
+    font-size: 1.1em;
+    color: #333;
+}
+
+.form-row input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.payment-methods {
+    margin-bottom: 20px;
+}
+
+.payment-option {
+    margin-bottom: 10px;
+}
+
+.payment-methods h2 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.payment-methods label {
+    font-size: 1.1em;
+    color: #333;
+}
+
+.payment-details {
+    margin-bottom: 30px;
+}
+
+.payment-details .form-row {
+    margin-bottom: 15px;
+}
+
+.payment-details label {
+    font-size: 1.1em;
+}
+
+.payment-details input {
+    font-size: 1.1em;
+    padding: 10px;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    font-size: 1.2em;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.receipt-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+}
+
+.receipt-modal-content {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-modal-content h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.receipt-modal-content p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.receipt-modal-content button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.receipt-modal-content button:hover {
+    background-color: #218838;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 2em;
+    cursor: pointer;
+    color: #333;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Payment Section -->
+    <section id="payment">
+        <div class="payment-container">
+            <h1>Complete Your Payment</h1>
+            <form id="payment-form">
+                <!-- Personal Details -->
+                <div class="form-row">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-row">
+                    <label for="address">Shipping Address</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+
+                <!-- Payment Methods -->
+                <div class="payment-methods">
+                    <h2>Select Payment Method</h2>
+                    <div class="payment-option">
+                        <input type="radio" id="credit-card" name="payment-method" value="Credit Card" required>
+                        <label for="credit-card">Credit Card</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="paypal" name="payment-method" value="PayPal">
+                        <label for="paypal">PayPal</label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="bank-transfer" name="payment-method" value="Bank Transfer">
+                        <label for="bank-transfer">Bank Transfer</label>
+                    </div>
+                </div>
+
+                <!-- Payment Details -->
+                <div class="payment-details">
+                    <div class="form-row">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" name="card-number" placeholder="XXXX-XXXX-XXXX-XXXX" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="expiry-date">Expiry Date</label>
+                        <input type="month" id="expiry-date" name="expiry-date" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" name="cvv" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" class="btn">Make Payment</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Receipt Modal -->
+    <div id="receipt-modal" class="receipt-modal">
+        <div class="receipt-modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Payment Receipt</h2>
+            <p><strong>Receipt Number:</strong> <span id="receipt-number"></span></p>
+            <p><strong>Name:</strong> <span id="receipt-name"></span></p>
+            <p><strong>Email:</strong> <span id="receipt-email"></span></p>
+            <p><strong>Address:</strong> <span id="receipt-address"></span></p>
+            <p><strong>Payment Method:</strong> <span id="receipt-method"></span></p>
+            <p><strong>Total Amount:</strong> $<span id="receipt-amount"></span></p>
+            <button id="download-receipt" class="btn">Download Receipt</button>
+            <button onclick="window.open('index.html')">Shop More</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Online Sportswear Store. All Rights Reserved.</p>
+            <p>Designed with ❤️ by POOJA</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('payment-form').addEventListener('submit', function(event) {
+    event.preventDefault(); // Prevent form submission
+
+    // Generate random receipt number
+    const receiptNumber = 'R' + Math.floor(Math.random() * 1000000);
+
+    // Retrieve form data
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const address = document.getElementById('address').value;
+    const paymentMethod = document.querySelector('input[name="payment-method"]:checked').value;
+    const totalAmount = 99.99; // Example total amount for payment
+
+    // Populate receipt modal
+    document.getElementById('receipt-number').textContent = receiptNumber;
+    document.getElementById('receipt-name').textContent = name;
+    document.getElementById('receipt-email').textContent = email;
+    document.getElementById('receipt-address').textContent = address;
+    document.getElementById('receipt-method').textContent = paymentMethod;
+    document.getElementById('receipt-amount').textContent = totalAmount.toFixed(2);
+
+    // Show receipt modal
+    document.getElementById('receipt-modal').style.display = 'flex';
+});
+
+document.querySelector('.close-btn').addEventListener('click', function() {
+    document.getElementById('receipt-modal').style.display = 'none';
+});
+
+document.getElementById('download-receipt').addEventListener('click', function() {
+    const receiptData = {
+        receiptNumber: document.getElementById('receipt-number').textContent,
+        name: document.getElementById('receipt-name').textContent,
+        email: document.getElementById('receipt-email').textContent,
+        address: document.getElementById('receipt-address').textContent,
+        paymentMethod: document.getElementById('receipt-method').textContent,
+        amount: document.getElementById('receipt-amount').textContent
+    };
+
+    const blob = new Blob([JSON.stringify(receiptData, null, 2)], { type: 'application/json' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = `receipt_${receiptData.receiptNumber}.txt`;
+    link.click();
+});
+
+    </script>
+</body>
+</html>
